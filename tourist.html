@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Tourist Spot - Kanniyakumari</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Tourist Spots in Kanniyakumari</h1>
+
+</header>
+
+<nav id="menu"></nav>
+
+<main>
+     <section class="tourism-contact">
+        <h2>Tourism Information</h2>
+
+        <p><strong>Tourist Information Centre:</strong></p>
+        <p>Kanyakumari Tourism Office</p>
+        <p>Near Beach Road, Kanyakumari, Tamil Nadu</p>
+
+        <p><strong>Phone:</strong> +91 4652 246223</p>
+        <p><strong>Email:</strong> tourismkumari@gmail.com</p>
+
+        <h3>Tourist Guide Assistance</h3>
+        <p>Registered Tourist Guide Help Desk</p>
+        <p><strong>Phone:</strong> +91 12345 67890</p>
+        <p><strong>Email:</strong> guidehelpkumari@gmail.com</p>
+    </section>
+<H2>To know more about the place click the image </H2>
+
+<div class="image-gallery">
+
+<div class="spot-item">
+
+
+
+<img src="viv.png"
+onclick="openSpot(
+'Vivekananda Rock Memorial',
+'viv.png',
+'The Vivekananda Rock Memorial is a famous monument located on a rocky island off the coast of Kanyakumari, India.It was built in honour of Swami Vivekananda, who is believed to have meditated on the rock in 1892.The memorial is surrounded by the meeting point of the Arabian Sea, Bay of Bengal, and Indian OceanVisitors reach the site by ferry and enjoy peaceful views of the sea and sunrise.It is an important spiritual and tourist landmark symbolising meditation and national unity.'
+)">
+<p class="spot-name">Vivekananda Rock Memorial</p>
+
+</div>
+
+
+
+<div class="spot-item">
+
+
+
+<img src="thiru.png"
+onclick="openSpot(
+'Thiruvalluvar Statue',
+'thiru.png',
+'The Thiruvalluvar Statue stands on a rocky island near Kanyakumari, India.It honours Thiruvalluvar, the author of the classical Tamil work Thirukkural.The statue is 133 feet tall, symbolising the 133 chapters of the Thirukkural.Built using thousands of stone blocks, it represents Tamil culture, ethics, and wisdom.It is one of the most iconic tourist attractions overlooking the meeting of three seas..'
+)">
+<p class="spot-name">Thiruvalluvar Statue</p>
+</div>
+
+
+
+<div class="spot-item">
+
+
+<img src="image.png"
+onclick="openSpot(
+'Kanyakumari Beach',
+'image.png',
+'Kanyakumari Beach is a famous coastal attraction located in Kanyakumari, India.It is known for the rare view of both sunrise and sunset over the sea.The beach marks the meeting point of the Arabian Sea, Bay of Bengal, and Indian Ocean.Rocky shores, strong waves, and cool sea breeze make it unique and scenic.Nearby landmarks like the Vivekananda Rock Memorial attract many tourists and pilgrims every year.'
+)">
+<p class="spot-name">Kanyakumari Beach</p>
+
+
+</div>
+
+
+
+<div class="spot-item">
+
+
+
+<img src="padm.png"
+onclick="openSpot(
+'Padmanabhapuram Palace',
+'padm.png',
+'Padmanabhapuram Palace is a historic wooden palace located near Kanyakumari in India.Built in the 16th century by the Travancore kings, it showcases traditional Kerala-style architecture.The palace is famous for its wooden carvings, murals, and polished black floors.Beautiful courtyards, royal chambers, and antique furniture reflect ancient royal life.Today, it is a protected heritage monument attracting many history lovers and tourists.'
+)">
+<p class="spot-name">Padmanabhapuram Palace</p>
+
+</div>
+
+
+
+<div class="spot-item">
+
+
+
+<img src="https://thumbs.dreamstime.com/b/mahatma-gandhi-memorial-mandapam-located-sea-shore-kanyakumari-india-239360184.jpg"
+onclick="openSpot(
+'Gandhi Mandapam',
+'https://thumbs.dreamstime.com/b/mahatma-gandhi-memorial-mandapam-located-sea-shore-kanyakumari-india-239360184.jpg',
+'Gandhi Mandapam in Kanyakumari is a memorial built to honour Mahatma Gandhi.His ashes were kept here before immersion in the sea.The structure is designed so that sunlight falls on the exact spot of the ashes every year on October 2, his birthday.It features traditional Indian architectural style with open spaces and sea views.Today, it is an important historical and tourist attraction near the seashore.'
+)">
+<p class="spot-name">Gandhi Mandapam</p>
+</div>
+
+
+
+<div class="spot-item">
+
+
+<img src="https://tse1.mm.bing.net/th/id/OIP.saQ1KEp6WqSi1U9u3EE4AQHaEK"
+onclick="openSpot(
+'Thirparappu Waterfalls',
+'https://tse1.mm.bing.net/th/id/OIP.saQ1KEp6WqSi1U9u3EE4AQHaEK',
+'Thirparappu Waterfalls is a beautiful waterfall located near Kanyakumari in Tamil Nadu.The waterfall flows from the Kodayar River and drops from a height of about 50 feetSurrounded by greenery, it is a popular picnic and tourist destination.A children’s park and bathing area make it ideal for families.Nearby temples and scenic views add to its natural beauty and cultural importance..'
+)">
+<p class="spot-name">Thirparappu Waterfalls</p>
+
+
+
+
+</div>
+
+</main>
+
+
+<!-- POPUP MODAL -->
+
+<div id="spotModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close-btn">&times;</span>
+
+<h2 id="modalTitle"></h2>
+
+<img id="modalImage">
+
+<p id="modalDescription"></p>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>2026 Kanniyakumari</p>
+
+</footer>
+
+</body>
+
+</html>
