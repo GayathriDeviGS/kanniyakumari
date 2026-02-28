@@ -350,10 +350,24 @@ transform:scale(1.05);
 
 }
 
+.spot-name {
+    color: rgb(240, 168, 168);
+    font-weight: bold;
+}
 
+#modalDescription {
+    color: rgb(19, 18, 18);
+}
+
+.modal-content {
+    background-color: white;
+    color: black;
+    opacity: 1;
+}
 
 
 .modal{
+    
 
 display:none;
 
@@ -526,7 +540,7 @@ background:#1f8a70;
 }
 
 
-/* FOOTER */
+
 
 footer{
 
